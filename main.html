@@ -1,16 +1,88 @@
 <!DOCTYPE html>
-
 <html>
-
 <head>
-	<link rel="stylesheet" href="styles.css">
+    <title>HTML Assignment 3</title>
 </head>
-
 <body>
-	<!-- the entire body must be written by student -->
-    <script type="text/javascript" src="./script.js">
-</script>
+
+    <h1 style="text-align: center;">HTML Assignment #3</h1>
+
+    <!-- Table 1 -->
+    <table id="table-1" class="middle" style="width: 100%;margin: 0 auto; border: 1px solid black; border-spacing: 1px; border-collapse: collapse;">
+        <tr>
+            <td style="border: 1px solid black; padding: 1px;">left</td>
+            <td class="center" style="border: 1px solid black; padding: 1px; text-align: center;">center</td>
+            <td class="right" style="border: 1px solid black; padding: 1px; text-align: right;">right</td>
+        </tr>
+        <tr class="center" style="text-align: center;">
+            <td id="t11" style="border: 1px solid black; padding: 1px; text-align: left;">left</td>
+            <td id="t12" style="border: 1px solid black; padding: 1px; text-align: center;">center</td>
+            <td id="t13" style="border: 1px solid black; padding: 1px; text-align: right;">right</td>
+        </tr>
+        <tr>
+            <td style="border: 1px solid black; padding: 1px;">left</td>
+            <td class="center" style="border: 1px solid black; padding: 1px; text-align: center;">center</td>
+            <td class="right" style="border: 1px solid black; padding: 1px; text-align: right;">right</td>
+        </tr>
+    </table>
+
+    <br><br>
+
+    <!-- Table 2 -->
+    <table id="table-2" class="middle" style="margin: 0 auto; border: 1px solid black; border-spacing: 1px; width: 100%;">
+        <tr>
+            <td id="t21" colspan="6" style="border: 1px solid black; padding: 1px;">&nbsp;</td>
+        </tr>
+        <tr>
+            <td rowspan="4" style="border: 1px solid black; padding: 1px;">&nbsp;</td>
+            <td style="border: 1px solid black; padding: 1px;">&nbsp;</td>
+            <td style="border: 1px solid black; padding: 1px;">&nbsp;</td>
+            <td style="border: 1px solid black; padding: 1px;">&nbsp;</td>
+            <td style="border: 1px solid black; padding: 1px;">&nbsp;</td>
+            <td style="border: 1px solid black; padding: 1px;">&nbsp;</td>
+        </tr>
+        <tr>
+            <td style="border: 1px solid black; padding: 1px;">&nbsp;</td>
+            <td colspan="3" style="border: 1px solid black; padding: 1px;">&nbsp;</td>
+            <td style="border: 1px solid black; padding: 1px;">&nbsp;</td>
+        </tr>
+        <tr>
+            <td style="border: 1px solid black; padding: 1px;">&nbsp;</td>
+            <td style="border: 1px solid black; padding: 1px;">&nbsp;</td>
+            <td style="border: 1px solid black; padding: 1px;">&nbsp;</td>
+            <td style="border: 1px solid black; padding: 1px;">&nbsp;</td>
+            <td style="border: 1px solid black; padding: 1px;">&nbsp;</td>
+        </tr>
+        <tr>
+            <td style="border: 1px solid black; padding: 1px;">&nbsp;</td>
+            <td style="border: 1px solid black; padding: 1px;">&nbsp;</td>
+            <td style="border: 1px solid black; padding: 1px;">&nbsp;</td>
+            <td style="border: 1px solid black; padding: 1px;">&nbsp;</td>
+            <td style="border: 1px solid black; padding: 1px;">&nbsp;</td>
+        </tr>
+        <tr>
+            <td colspan="6" style="border: 1px solid black; padding: 1px;">&nbsp;</td>
+        </tr>
+    </table>
+
+    <br><br>
+
+    <!-- Table 3 -->
+    <table id="table-3" class="middle" style="margin: 0 auto; border: 1px solid black; border-spacing: 1px; width: 100%;">
+        <tr>
+            <td style="border: 1px solid black; padding: 1px; background-color: green;">&nbsp;</td>
+        </tr>
+        <tr>
+            <td id="t-image" style="border: 1px solid black; padding: 1px; text-align: center;">
+                <img src="https://www2.d125.org/applied_arts/teched/courses/WEB/portfolios/2013_FallP3/Luthra%20Portfolio/images-1.jpeg" alt="Sample Image" style="display: block; margin: 0 auto; max-width: 100%; height: auto;">
+            </td>
+        </tr>
+        <tr>
+            <td style="border: 1px solid black; padding: 1px; background-color: blue;">&nbsp;</td>
+        </tr>
+    </table>
+
+    <script type="text/javascript" src="./script.js"></script>
 
 </body>
-
 </html>
